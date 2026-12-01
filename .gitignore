@@ -1,0 +1,17 @@
+# Private configuration
+/auth/config.php
+/db-connect/connect.php
+
+# Node dependencies
+/node_modules/
+
+# Editor files
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
