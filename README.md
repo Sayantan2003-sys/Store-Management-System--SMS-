@@ -21,13 +21,13 @@ The application is designed around a simple inventory workflow:
 
 The dashboard provides quick access to the main inventory sections and admin list.
 
-![Store Management System Dashboard](screenshots/dashboard.webp)
+![Store Management System Dashboard](screenshots/dashboard.png)
 
 ### Product Stock Report
 
 The report page shows the total received quantity, total spent quantity, available quantity, and the individual stock-entry histories for a selected product.
 
-![Product Stock Report](screenshots/product-stock-report.webp)
+![Product Stock Report](screenshots/product-stock-report.png)
 
 ---
 
